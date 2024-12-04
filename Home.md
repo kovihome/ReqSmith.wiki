@@ -34,10 +34,10 @@ This wiki is organized into the following sections to help you quickly find the 
     - **Plugins**: Customizable generators for specific languages or frameworks.
     - **Repository**: A collection of predefined modules for reuse.
 
-### 3. **Getting Started**
+### 3. **[Getting Started](./Getting-Started)**
 - Step-by-step guides to help you install ReqSmith, create your first project, and generate your first lines of code.
 
-### 4. **ReqM Requirement Model**
+### 4. **[ReqM Requirement Model](./ReqM-Model-Language)**
 - Dive deep into the **ReqM modeling language**, including its syntax, supported elements, and best practices for writing reusable models.
 
 ### 5. **Compose Application**

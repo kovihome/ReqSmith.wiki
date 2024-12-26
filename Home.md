@@ -30,7 +30,7 @@ This wiki is organized into the following sections to help you quickly find the 
 ### 2. **Overview**
 - Understand the overall architecture and the main components of ReqSmith:
     - **ReqM model**: The requirement modeling language.
-    - **Compose application**: The engine that processes the ReqM model and generates code.
+    - **Forge application**: The engine that processes the ReqM model and generates code.
     - **Plugins**: Customizable generators for specific languages or frameworks.
     - **Repository**: A collection of predefined modules for reuse.
 
@@ -40,8 +40,8 @@ This wiki is organized into the following sections to help you quickly find the 
 ### 4. **[ReqM Requirement Model](./ReqM-Model-Language)**
 - Dive deep into the **ReqM modeling language**, including its syntax, supported elements, and best practices for writing reusable models.
 
-### 5. **Compose Application**
-- Learn how the **Compose application** processes the ReqM model to generate source code and how to configure it to suit your project.
+### 5. **Forge Application**
+- Learn how the **Forge application** processes the ReqM model to generate source code and how to configure it to suit your project.
 
 ### 6. **Plugin System**
 - Discover how plugins enable language and framework-specific code generation, how to use existing plugins, and how to create custom plugins.

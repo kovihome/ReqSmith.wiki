@@ -25,9 +25,9 @@ Before you begin, make sure you have the following:
 
 ### Option 1: Download the Latest Release
 1. Visit the [Releases](https://github.com/kovihome/ReqSmith/releases) page on GitHub.
-2. Download the latest **ReqSmith binary** (composer-_\<version\>_.zip or composer-_\<version\>_.tgz) for your operating system.
+2. Download the latest **ReqSmith binary** (forge-_\<version\>_.zip or forge-_\<version\>_.tgz) for your operating system.
 3. Unzip the package into your desired directory.
-4. Add the `composer-<version>/bin` binary to your system's PATH for easy access.
+4. Add the `forge-<version>/bin` binary to your system's PATH for easy access.
 
 ### Option 2: Build from Source
 1. Clone the ReqSmith repository:
@@ -44,15 +44,15 @@ Before you begin, make sure you have the following:
    ```
 4. Unzip the package into your desired directory:
    ```bash
-   unzip ./app/build/distributions/composer-0.2.0.zip -d <your_directory>
+   unzip ./app/build/distributions/forge-0.2.0.zip -d <your_directory>
    ```
 5. Add it to the system's PATH:
    ```bash
-   export PATH=$PATH:<your_directory>/composer-<version>/bin 
+   export PATH=$PATH:<your_directory>/forge-<version>/bin 
    ```
 6. Run the application:
    ```bash
-   composer <options>
+   forge <options>
    ```
 
 ---
@@ -68,7 +68,7 @@ Before you begin, make sure you have the following:
    
    Supposing you are using gradle build system.
    ```bash
-   composer --init -b gradle
+   forge --init -b gradle
    ```
 3. **Write a ReqM Model**:
    Create a file named `requirements.reqm` in the `src/main/reqm` directory and define your requirements using the **ReqM modeling language**. Here’s a simple example:
@@ -83,13 +83,13 @@ Before you begin, make sure you have the following:
    }
    ```
 
-4. **Run the ReqSmith Composer Tool**:
+4. **Run the ReqSmith Forge Tool**:
 
    Generate source code from your `requirements.reqm` file:
  
    Selecting kotlin as your favorite language for source code generated. 
    ```bash
-   composer -l kotlin
+   forge -l kotlin
    ```
 
 5. **Check the Generated Code**:

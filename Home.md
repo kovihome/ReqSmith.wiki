@@ -4,59 +4,59 @@ Welcome to the official documentation for **ReqSmith**, a new approach to applic
 
 ---
 
-## **What is ReqSmith?**
+## **What is ReqSmith? - An Overview**
 
-ReqSmith is a tool that bridges the gap between **user requirements** and **application source code**, simplifying application development. Using the **Requirement Model (ReqM)**, ReqSmith captures requirements in a structured way and generates complete source code for your application. Its modular design ensures flexibility and extensibility for various programming languages, frameworks, and architectures.
+ReqSmith is a tool that bridges the gap between **user requirements** and **source code generation**, simplifying application development. Using the **ReqM model**, ReqSmith captures requirements in a structured way and generates complete source code for your application. Its modular design ensures flexibility and extensibility for various programming languages, frameworks, and architectures.
 
----
-
-## **Key Features**
-
+**Key Features**
 - **Requirement-Driven Development**: Model user requirements using the **ReqM requirement model**.
 - **Code Generation**: Automatically generate source code tailored to your specifications.
 - **Plugin System**: Extend functionality by developing or integrating **custom plugins**.
 - **Repository of Predefined Modules**: Use and share ready-to-go modules for common application features.
 - **Multi-Language and Framework Support**: Generate code for multiple platforms, frameworks, and languages.
 
----
+[Learn more about ReqSmith, its architecture, and the way it handles the development.](#)
+ 
+## **Planning the App - Requirement Model**
+Dive deep into the **ReqM modeling language**, including its syntax, supported elements.
+- [Requirements in general](#)
+- [What is Requirement Model (ReqM)?](#)
+- [General syntax of ReqM elements](#)
+- ReqM element types: [application](#), [module](#), [entity](#), [class](#), [actor](#), [view](#), [feature](#), [style](#)
 
-## **How to Use This Wiki**
+## **Building Blocks - The Repository System**
+Explore the **repository** of predefined building blocks for common application features, or learn how to create and share your own.
+- [What is the ReqSmith Repository?](#)
+- Composing requirements into effective model
+- Repository structure
+- [Predefined Modules in the Standard Repository](#)
+- Creating Custom Modules
+- Managing the Repository
 
-This wiki is organized into the following sections to help you quickly find the information you need:
+## **Create the App - Implementation**
+Discover how to control the implementation of the application.
+- Architecture of the application
+- [Art and design](#)
+- [Code generation and generators](#)
+- Plugin System
+- Create your own custom plugin
 
-### 1. **Introduction**
-- Learn what ReqSmith is, what it does, and why it’s useful.
+## **Using Forge Application**
+Learn how the **Forge application** processes the ReqM model to generate source code and how to configure it to suit your project.
+- [Create project structure for ReqM](#)
+- [Compose model and generate source code](#)
+- Publish requirement modul
+- Generate documentation
+- Generate tests
+- Back annotation / Reverse engineering
 
-### 2. **Overview**
-- Understand the overall architecture and the main components of ReqSmith:
-    - **ReqM model**: The requirement modeling language.
-    - **Forge application**: The engine that processes the ReqM model and generates code.
-    - **Plugins**: Customizable generators for specific languages or frameworks.
-    - **Repository**: A collection of predefined modules for reuse.
-
-### 3. **[Getting Started](./Getting-Started)**
-- Step-by-step guides to help you install ReqSmith, create your first project, and generate your first lines of code.
-
-### 4. **[ReqM Requirement Model](./ReqM-Model-Language)**
-- Dive deep into the **ReqM modeling language**, including its syntax, supported elements, and best practices for writing reusable models.
-
-### 5. **Forge Application**
-- Learn how the **Forge application** processes the ReqM model to generate source code and how to configure it to suit your project.
-
-### 6. **Plugin System**
-- Discover how plugins enable language and framework-specific code generation, how to use existing plugins, and how to create custom plugins.
-
-### 7. **Repository System**
-- Explore the **repository** of predefined modules for common application features, or learn how to create and share your own.
-
-### 8. **Examples and Tutorials**
-- Access complete example projects, tutorials, and video guides to help you master ReqSmith.
-
-### 9. **FAQ**
-- Find answers to frequently asked questions about ReqSmith.
-
-### 10. **Additional Resources**
-- Explore API documentation, release notes, and contribution guidelines.
+## **Typical Use Cases**
+Examine typical use cases of application development with ReqSmith system.
+- "Hello, world!" command line application
+- View templates
+- Persistence
+- Scheduled background activity
+- Architecture of a Large Company System
 
 ---
 
@@ -91,7 +91,7 @@ Check the [Contributing Guidelines](./Contributing) for more details.
 Need help? Reach out to us through the following channels:
 
 - **Email**: kovihome86@gmail.com
-- **Community Forum**: [ReqSmith Discussions](https://example.com/discussions)
+- **Community Forum**: [ReqSmith Discussions](#)
 - **GitHub**: Report issues or submit pull requests on our [GitHub Repository](https://github.com/kovihome/reqsmith).
 
 ---

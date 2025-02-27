@@ -19,10 +19,10 @@ ReqSmith is a tool that bridges the gap between **user requirements** and **sour
  
 ## **Planning the App - Requirement Model**
 Dive deep into the **ReqM modeling language**, including its syntax, supported elements.
-- [Requirements in general](#)
-- [What is Requirement Model (ReqM)?](#)
-- [General syntax of ReqM elements](#)
-- ReqM element types: [application](#), [module](#), [entity](#), [class](#), [actor](#), [view](#), [feature](#), [style](#)
+- [Requirements in general](./ReqM-Requirements)
+- [What is Requirement Model (ReqM)?](./ReqM-General)
+- [General syntax of ReqM elements](./ReqM-Syntax)
+- ReqM element types: [application](./ReqM-Application), [module](#), [entity](#), [class](#), [actor](#), [view](#), [feature](#), [style](#)
 
 ## **Building Blocks - The Repository System**
 Explore the **repository** of predefined building blocks for common application features, or learn how to create and share your own.
@@ -73,6 +73,17 @@ Ready to dive in? Here’s how to get started:
 
 ---
 
+## **FAQ**
+- Find answers to frequently asked questions about ReqSmith.
+
+---
+
+## **Additional Resources**
+- Explore API documentation, release notes, and contribution guidelines.
+- Tutorials
+
+---
+
 ## **Contribute to ReqSmith**
 
 ReqSmith is a community-driven tool. We welcome your contributions! You can contribute by:
@@ -90,8 +101,9 @@ Check the [Contributing Guidelines](./Contributing) for more details.
 
 Need help? Reach out to us through the following channels:
 
-- **Email**: kovihome86@gmail.com
-- **Community Forum**: [ReqSmith Discussions](#)
+- **Email**: support@reqsmith.com
+- **Community Forum**: [ReqSmith Discussions](https://example.com/discussions)
+- **Slack/Discord**: Join our developer community (link to the channel).
 - **GitHub**: Report issues or submit pull requests on our [GitHub Repository](https://github.com/kovihome/reqsmith).
 
 ---

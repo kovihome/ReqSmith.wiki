@@ -9,11 +9,13 @@ Welcome to the official documentation for **ReqSmith**, a new approach to applic
 ReqSmith is a tool that bridges the gap between **user requirements** and **source code generation**, simplifying application development. Using the **ReqM model**, ReqSmith captures requirements in a structured way and generates complete source code for your application. Its modular design ensures flexibility and extensibility for various programming languages, frameworks, and architectures.
 
 **Key Features**
-- **Requirement-Driven Development**: Model user requirements using the **ReqM requirement model**.
-- **Code Generation**: Automatically generate source code tailored to your specifications.
-- **Plugin System**: Extend functionality by developing or integrating **custom plugins**.
+- **Separate application plan and implementation**: Developer defines only the requirement, the application's code generators are responsible for the implementation.
+- **Convention over Configuration**: No need to define everything explicitly, for missing pieces pre-defined defaults will be used.  
+- **Requirement-Driven Development**: Define user requirements using the **ReqM requirement model** in an abstract, consistent, validable and testable manner.
+- **Composing requirements**: As user defined requirements are usually incomplete, ReqSmith gathers the missing pieces from a large repository of design patterns, best practices and framework modules.
 - **Repository of Predefined Modules**: Use and share ready-to-go modules for common application features.
-- **Multi-Language and Framework Support**: Generate code for multiple platforms, frameworks, and languages.
+- **Code Generation by Plugins**: Automatically generate source code tailored to your specifications. Using plugins enables to create application for theoretically any of platforms, languages, frameworks or build systems.
+- **Incremental development**: Early application prototype can be built and tested in every stage of the requirement definition.
 
 [Learn more about ReqSmith, its architecture, and the way it handles the development.](#)
  

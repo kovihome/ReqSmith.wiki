@@ -22,7 +22,7 @@ ReqSmith is a tool that bridges the gap between **user requirements** and **sour
 ## **Planning the App - Requirement Model**
 Dive deep into the **ReqM modeling language**, including its syntax, supported elements.
 - [Requirements in general](./ReqM-Requirements)
-- [What is Requirement Model (ReqM)?](./ReqM-General)
+- [What is Requirement Model?](./ReqM-General)
 - [General syntax of ReqM elements](./ReqM-Syntax)
 - ReqM element types: [application](./ReqM-Application), [module](#), [entity](#), [class](#), [actor](#), [view](#), [feature](#), [style](#)
 

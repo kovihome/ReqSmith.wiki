@@ -172,18 +172,6 @@ The following attributes can be used within a **style** definition:
 
 ### AlignType
 
-### ColorType
-
-### ImageReference
-
-### SizeType
-
-### TextFormat
-
-### BorderFormat
-
-### AlignType
-
 `AlignType` is an enumeration type with the following values:
 
 * **left** – left alignment

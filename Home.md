@@ -24,7 +24,7 @@ Dive deep into the **ReqM modeling language**, including its syntax, supported e
 - [Requirements in general](./ReqM-Requirements)
 - [What is Requirement Model?](./ReqM-General)
 - [General syntax of ReqM elements](./ReqM-Syntax)
-- ReqM element types: [application](./ReqM-Application), [module](#), [entity](#), [class](#), [actor](#), [view](#), [feature](#), [style](#)
+- ReqM element types: [application](./ReqM-Application), [module](#), [entity](#), [class](#), [actor](#), [view](#), [feature](#), [style](./ReqM-Style)
 
 ## **Building Blocks - The Repository System**
 Explore the **repository** of predefined building blocks for common application features, or learn how to create and share your own.
